@@ -24,6 +24,9 @@
 .DS_Store
 *.pem
 
+# Claude Code internal files
+.claude/
+
 # debug
 npm-debug.log*
 yarn-debug.log*
@@ -39,3 +42,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# python
+agent/.venv/
+agent/__pycache__/
+agent/nodes/__pycache__/
+agent/tools/__pycache__/
+__pycache__/
+*.pyc
